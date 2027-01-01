@@ -1,0 +1,8 @@
+Adwaita cursors, by the GNOME Project (https://www.gnome.org), from adwaita-icon-theme:
+https://gitlab.gnome.org/GNOME/adwaita-icon-theme
+
+Changed for blackarch-config-gtk: scaled down to size 18, with the white outline
+drawn again one pixel wide.
+
+License, the same as the original: Creative Commons Attribution-ShareAlike 3.0
+https://creativecommons.org/licenses/by-sa/3.0/

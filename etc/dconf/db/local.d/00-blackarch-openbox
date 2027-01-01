@@ -1,0 +1,10 @@
+# The defaults of the GTK 4 applications with libadwaita, for every user: the same font, mouse
+# pointer and dark colours as the rest of the desktop.
+[org/gnome/desktop/interface]
+font-name='Terminus (TTF) 14'
+document-font-name='Terminus (TTF) 14'
+monospace-font-name='Terminus (TTF) 14'
+cursor-theme='Adwaita-small'
+cursor-size=18
+color-scheme='prefer-dark'
+gtk-theme='Adwaita-dark'
